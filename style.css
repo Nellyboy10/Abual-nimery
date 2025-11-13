@@ -1,0 +1,49 @@
+h1{
+  font-size:30px;
+  font-weight:bold;
+  font-family:monospace;
+  margin-left:70px;
+  color:red;  
+  
+  margin-top:20px;
+}
+.football-info{
+  font-size:20px;
+  color:green;
+  font-weight:bold;
+  margin-left:50px;
+  width:800px
+}
+.stadium-pic{
+  width:600px;
+}
+h2{
+  font-size:30px;
+  font-weight:bold;
+  color:brown;
+  margin-left:10px;
+}
+#football-inst{
+  font-size:20px;
+  font-family:arail;
+}
+h3{
+  font-size:20px;
+  font-weight:bold;
+  color:brown
+}
+.top-player{
+  font-size:20px;
+  font-weight:bold;
+}
+.magic-player{
+  width:400px;
+}
+#football-culture{
+  font-size:20px;
+  font-weight:bold;
+  width:700px;
+}
+div{
+  background-color:grey;
+}
